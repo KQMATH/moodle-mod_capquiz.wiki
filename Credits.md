@@ -7,7 +7,7 @@
 * [André Storhaug](https://github.com/andstor) of the Norwegian University of Science and Technology. Contact at: <andr3.storhaug@gmail.com>.
 * Sebastian S. Gundersen of the Norwegian University of Science and Technology. Contact at: <sebastsg@stud.ntnu.no>.
 
-**Original idea**: Siebe Bruno Van Albada siebe.b.v.albada@ntnu.no
+**Original idea**: Siebe Bruno Van Albada of the Norwegian University of Science and Technology. Contact at: <siebe.b.v.albada@ntnu.no>
 
 ## Founding
 The first prototype was funded in part by [Norgesuniversitetet](https://norgesuniversitetet.no).
