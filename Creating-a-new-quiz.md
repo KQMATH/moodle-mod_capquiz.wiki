@@ -1,6 +1,6 @@
 # Creating a new quiz
 CAPQuiz is an activity module, and a quiz is created like other activities.
-During the creation of a CAPQuiz activity (quiz), one are presented with several setup stages.
+During the creation of the quiz, one are presented with several setup stages.
 
 A CAPQuiz activity consists of mainly two parts:
 
