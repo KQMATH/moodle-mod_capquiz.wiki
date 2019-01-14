@@ -6,6 +6,6 @@ Be sure to read the [CONTRIBUTING.md](https://github.com/KQMATH/moodle-mod_capqu
 
 For a an overview of the past development history, please read the [CHANGELOG.md](https://github.com/KQMATH/moodle-mod_capquiz/blob/master/CHANGELOG.md).
 
-A lot of developer docs for Moodle question types can be found at [Moodle developer docs](https://docs.moodle.org/dev/Activity_modules).
+A lot of developer docs for Moodle activity modules can be found at [Moodle developer docs](https://docs.moodle.org/dev/Activity_modules).
 
 Please use the site map to navigate other developer pages.
