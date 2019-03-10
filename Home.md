@@ -14,4 +14,4 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
 * **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
-  * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages)
+  * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
