@@ -14,6 +14,12 @@ The first prototype was funded in part by [Norgesuniversitetet](https://norgesun
 
 The development of CAPQuiz has been funded in part by internal grants from Ålesund University College and NTNU Toppundervisning at [NTNU - Norwegian University of Science and Technology](http://www.ntnu.no).
 
+# Translation of the CAPQuiz Project
+CAPQuiz is released in many languages, using Moodle's AMOS language system. Details of how to translate CAPQuiz, are given on the [languages](../Developer/Languages.md) developer's page.
+
+  * EN: English, by Aleksander Skrede, [André Storhaug](https://github.com/andstor) and Sebastian S. Gundersen.
+  * NO: Norwegian (Bokmål), by [André Storhaug](https://github.com/andstor).
+  * ES_MX: Spanish (Mexico), by [Germán Valero Elizondo](https://github.com/germanvaleroelizondo).
 
 # User list
 
