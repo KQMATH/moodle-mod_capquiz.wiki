@@ -1,4 +1,4 @@
-## How to translate CAPQuiz
+# How to translate CAPQuiz
 
 CAPQuiz is part of Moodle. Hence, we have used the Moodle translation management system.  
 
