@@ -1,3 +1,12 @@
+# Supported languages
+
+CAPQuiz has been translated into the following languages:
+* English
+* Norwegian (Bokmål)
+* Spanish (Mexico)
+
+Details of who translated CAPQuiz are given under [credits](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Credits#translation-of-the-capquiz-project). If you need these languages please contact the developers for more details of the status of this work.
+
 # How to translate CAPQuiz
 
 CAPQuiz is part of Moodle. Hence, we have used the Moodle translation management system.  
