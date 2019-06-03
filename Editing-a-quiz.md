@@ -15,7 +15,37 @@ The system takes a set of questions with rating closest to the ideal question ra
 The teacher can also select a blacklist period, to avoid questions from being repeated. ( Prevent the same question to be used for N attempts ).
 
 ## Rating system
-The rating system is based on the [Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system). The questions and the students have different K-factors which can be set independently.
+
+The rating system is based on the
+[Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system).
+The questions and the students have different K-factors which can be 
+set independently.
+
+The student K-factor should be seen in relation to the desired win 
+probability under *Matchmaking*.  If the student answers incorrectly
+he looses rating points calculated as K times the estimated win 
+probability.  If he answers correctly he gains rating points given as
+K times 1 less the estimated win probability.  
+A lower K-factor means that the students answer more questions to 
+reach their target.  A higher K-factor may leave the students answering
+the same questions many times, even if they are answered correctly, 
+especially if there are relatively few questions in the list.
+
+**Example**
+I.e. if the desired
+win probability is 75%, we expect a student answering perfectly to
+gain K/4 points per question on average.  With K=32, it thus takes
+more than 33 questions to rise from 1200 to 2000 rating points
+
+The question K-factor is less critical for the student experience.
+Keeping it low means that the ratings are fairly stable, and the 
+students with the same rating get the same number of rating points
+for answering the same question.
+Higher K-factors may be necessary with a new question list where
+the ratings are not expected to be good estimates of the actual
+difficulty.  The higher K-factors means that the ratings will 
+adapt to relative student performance, but random factors get more
+influence on the activity.
 
 ## Question
 This is where the list of questions is composed. The interface is similar to that of [JazzQuiz](https://github.com/KQMATH/moodle-mod_jazzquiz), with the question list on the left and the question bank on the right.
