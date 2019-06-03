@@ -23,11 +23,18 @@ Any new user participating in the quiz initially gets this default user rating.
 Scroll down to the bottom of the page and press the [Save and display] button to start the quiz setup. You are then taken to the question list setup.
 
 ## [Question lists](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Question-lists)
-Question lists are an essential part of CAPQuiz. Question lists are the collection of questions a particular activity of CAPQuiz is using. Mainly, they are for keeping track of questions and their ratings. The question lists can later be converted into a [question list template](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Question-list-templates) and shared with others.
+
+The question list is the contents of a CAPQuiz activity.
+The question list is a collection of questions from the Moodle
+question bank with difficulty ratings.  
+Setting up a CAPQuiz activitity, the curation of the question list
+is always the most important and time-consuming task.
 
 One are presented a view where he can choose to either:
 * copy an existing question list template as the basis for the new quiz.
 * create a new question list from scratch.
+
+Read more about [Question lists](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Question-lists).
 
 ### 1. Use template
 If an question list template is available for use, they are listed under "Select one of these templates for your quiz". Select the desired template.

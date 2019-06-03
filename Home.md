@@ -5,6 +5,7 @@ Computer adaptive practice quiz module for Moodle.
 * [Credits](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Credits)
 
 ## Where to start ##
+
 Welcome to the official user documentation for the [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz).
 
 * **Teachers**
