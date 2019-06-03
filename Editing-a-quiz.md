@@ -35,7 +35,9 @@ especially if there are relatively few questions in the list.
 I.e. if the desired
 win probability is 75%, we expect a student answering perfectly to
 gain K/4 points per question on average.  With K=32, it thus takes
-more than 33 questions to rise from 1200 to 2000 rating points
+about 100 questions to rise from 1200 to 2000 rating points.
+(This is a rough estimate which depends on the number and distribution
+of questions.)
 
 The question K-factor is less critical for the student experience.
 Keeping it low means that the ratings are fairly stable, and the 
