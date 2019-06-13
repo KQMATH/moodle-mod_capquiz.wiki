@@ -13,13 +13,7 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
 * **Students**
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
+  * [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements)
 * **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
   * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
-
-
-# Requirements
-The plugin supports Moodle 3.5, 3.6, and 3.7.
-Additionally, to be compatible with Moodle 3.5, the minimum required PHP version is 7.0.
-For when Moodle 3.7 is the minimum version supported, the PHP version must be at least 7.1.
-(Last updated: June 2019)
