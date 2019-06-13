@@ -21,5 +21,5 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
 # Requirements
 The plugin supports Moodle 3.5, 3.6, and 3.7.
 Additionally, to be compatible with Moodle 3.5, the minimum required PHP version is 7.0.
-For when Moodle 3.7 is the minimum version supported, the PHP version must be greater than 7.1.
+For when Moodle 3.7 is the minimum version supported, the PHP version must be at least 7.1.
 (Last updated: June 2019)
