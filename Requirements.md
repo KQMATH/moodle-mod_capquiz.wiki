@@ -1,6 +1,6 @@
 # Requirements
 
-We aim to make the plugin comaptible with any officially supported version of Moodle without requiring additional dependencies. We test on the last version and the last LTS version.
+We aim to make the plugin compatible with any officially supported version of Moodle without requiring additional dependencies. We test on the last version and the last LTS version.
 
 Currently, this means that CAPQuiz should run on Moodle 3.5 (LTS), 3.6, and 3.7, but our testing on 3.6 is limited.
 
