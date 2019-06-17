@@ -1,6 +1,5 @@
 This is an on-going discussion on how anonymity can be established.
 
-
 # Anonomous user in the database
 
 It is not possible to create a question_attempt without a user ID.  As
@@ -22,9 +21,26 @@ This is what ActiveQuiz does.
 Alternatively, student IDs for each answer can be made available to 
 admin but not to the teacher.
 
+# Class list
+
+Even when answers are anonymous, it is an advantage to be able to
+get a class list showing participation.
+
 # Guest user
 
 Is it possible to let a guest user take quiz?
 
 We have not yet figured out how.  There is no apparent way to validate
 an answer without a UI.
+
+# Summary
+
+In order of priority
+1.  Make all reports, except the classlist, anonymous. 
+2.  Allow anonymous sessions, where the link to the user ID is severed
+  at some point in the process.
+3.  Support classlists, even for anonymous sessions. (Can be made optional.)
+4.  Allow non-anonymous sessions.
+
+Anonymous sessions should be the default.
+
