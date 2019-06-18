@@ -17,6 +17,3 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
 * **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
   * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
-* Design considerations
-  * [Anonymity](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Anonymity).
-  * [Architecture](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Architecture).
