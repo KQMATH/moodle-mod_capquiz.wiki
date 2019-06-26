@@ -1,10 +1,7 @@
-CAPQuiz supports grading, based on the number of stars students achieve.
-In the grading tab, you may set the required number of stars for a passing grade. The default is 3 stars.
-Below, a date and time can be set, for when the final grading is done.
+CAPQuiz supports grading. The number of stars achieved can be transferred to the grade book for the course, as a grade. In the grading tab, you may set the required number of stars for a passing grade. The default is 3 stars. A deadline must be set. If no deadline is desired, it can be set some decades into the future, which should suffice in practice.
 
-When the final grading is done, students can still continue making attempts on the questions.
-Their rating and number of stars will progress as usual.
-However, the grade is no longer affected.
-The student is informed about this in the attempt page.
+A temporary grade, i.e. current number of stars, is transferred and updated continuously in the grade book. Once the deadline passes, this grade is permanent, and no longer updated.
 
-As an instructor, you can see both the graded and ungraded values in the class list tab, where you can also sort the table by those columns.
+Students can continue working on the activity after the deadline, it just does not affect the grade. The student is informed about this in the attempt page.
+
+In the class list, within CAPQuiz, the instructor can see both the grade (number of stars at the deadline) and the current number of stars. Before the deadline these two numbers are equal.  After the deadline they may differ.
