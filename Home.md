@@ -10,10 +10,12 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
 
 * **Teachers**
   1. [Creating a new quiz](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Creating-a-new-quiz).
+  2. [Publishing a quiz](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Publishing-a-quiz).
+  3. [Grading](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Grading).
 * **Students**
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
-  * [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements)
+  * [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements).
 * **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
   * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
