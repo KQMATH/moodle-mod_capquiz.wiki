@@ -30,6 +30,16 @@ mod/capquiz/report/name/
 * It is possible to make a working plugin with only the first three of these.
 * The only lang string you need to define is `pluginname`.
 
+## Naming conventions
+Following naming conventions should be kept in mind while writing a CAPQuiz report plugin:
+
+* Folder name should be same as pluginname, in lowercase.
+* Name of the extended class should be in format `\capquizreport_name\report`
+* `\ capquizreport_name\report` must implement the function
+```php
+function display($capquiz, $cm, $course, $download) {}
+```
+
 ## When a user view the report
 The will go to a URL like `https://.../mod/capquiz/view_report.php?id=cmid&mode=name`. There may also be additional parameters in the URL if your report contains several internal pages with links between them. The attempts reports is a good example of this.
 
