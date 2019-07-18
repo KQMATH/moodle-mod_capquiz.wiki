@@ -30,6 +30,9 @@ mod/capquiz/report/name/
 * It is possible to make a working plugin with only the first three of these.
 * The only lang string you need to define is `pluginname`.
 
+## Template
+A basic template for capquiz report plugin is available at [Github](https://github.com/KQMATH/moodle-capquizreport_template)
+
 ## Naming conventions
 Following naming conventions should be kept in mind while writing a CAPQuiz report plugin:
 
