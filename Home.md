@@ -14,8 +14,9 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
   3. [Grading](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Grading).
 * **Students**
 * **Administrators**
-  * [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
-  * [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements).
+  1. [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
+  2. [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements).
 * **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
-  * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
-  * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
+  1. [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
+  2. [Sub-plugins](Sub-plugins).
+  3. [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
