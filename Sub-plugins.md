@@ -4,4 +4,4 @@ Moodle supports sub-plugins in activity modules. This can be used to plugin othe
 
 Currently, CAPQuiz supports the following sub-plugins:
 * [Reports](Reports)
-  1. [Attempts reports](Attempts-report)
+  1. [Attempts report](Attempts-report)
