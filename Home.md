@@ -9,14 +9,14 @@ Computer adaptive practice quiz module for Moodle.
 Welcome to the official user documentation for the [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz).
 
 * **Teachers**
-  1. [Creating a new quiz](Creating-a-new-quiz).
-  2. [Publishing a quiz](Publishing-a-quiz).
-  3. [Grading](Grading).
+  1. [Creating a new quiz](Creating-a-new-quiz)
+  2. [Publishing a quiz](Publishing-a-quiz)
+  3. [Grading](Grading)
 * **Students**
 * **Administrators**
-  1. [Installation instructions](Installation-instructions#installation-instructions).
-  2. [Requirements](Requirements).
+  1. [Installation instructions](Installation-instructions#installation-instructions)
+  2. [Requirements](Requirements)
 * **[Developers](Developer)**
-  1. [Developer docs](Developer).
-  2. [Sub-plugins](Sub-plugins).
-  3. [Languages](Languages).
+  1. [Developer docs](Developer)
+  2. [Sub-plugins](Sub-plugins)
+  3. [Languages](Languages)
