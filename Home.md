@@ -12,7 +12,7 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
   1. [Creating a new quiz](Creating-a-new-quiz)
   2. [Publishing a quiz](Publishing-a-quiz)
   3. [Grading](Grading)
-  4. [Generating reports](Viewing-reports)
+  4. [Generating reports](Generating-reports)
 * **Students**
 * **Administrators**
   1. [Installation instructions](Installation-instructions#installation-instructions)
