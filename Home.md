@@ -11,7 +11,7 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
 * **Teachers**
   1. [Creating a new quiz](Creating-a-new-quiz)
   2. [Publishing a quiz](Publishing-a-quiz)
-  3. [Generating reports](Generating-reports)
+  3. [Accessing reports](Accessing-reports)
   4. [Grading](Grading)
 * **Students**
 * **Administrators**
