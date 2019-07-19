@@ -25,3 +25,9 @@ Be sure to meet CAPQuiz's [requirements](https://github.com/KQMATH/moodle-mod_ca
 
 # Uninstalling
 Delete the module from the **Activities** module list in the admin section.
+
+# Sub-plugins
+Each sub-plugin type defines its own installation instruction. One does not need to install the sub-plugin types implementations that ships with CAPQuiz. Although, they can be uninstalled if preferred.
+
+For detailed installation instructions, see:
+* [Reports installation instructions](Reports-installation-instructions)
