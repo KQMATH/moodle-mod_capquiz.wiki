@@ -9,13 +9,16 @@ Computer adaptive practice quiz module for Moodle.
 Welcome to the official user documentation for the [CAPQuiz activity module](https://moodle.org/plugins/mod_capquiz).
 
 * **Teachers**
-  1. [Creating a new quiz](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Creating-a-new-quiz).
-  2. [Publishing a quiz](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Publishing-a-quiz).
-  3. [Grading](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Grading).
+  1. [Creating a new quiz](Creating-a-new-quiz)
+  2. [Publishing a quiz](Publishing-a-quiz)
+  3. [Accessing reports](Accessing-reports)
+  4. [Grading](Grading)
 * **Students**
 * **Administrators**
-  * [Installation instructions](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Installation-instructions#installation-instructions).
-  * [Requirements](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Requirements).
-* **[Developers](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer)**
-  * [Developer docs](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Developer).
-  * [Languages](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Languages).
+  1. [Installation instructions](Installation-instructions#installation-instructions)
+     1. [Reports](Reports-installation-instructions)
+  2. [Requirements](Requirements)
+* **[Developers](Developer)**
+  1. [Developer docs](Developer)
+  2. [Sub-plugins](Sub-plugins)
+  3. [Languages](Languages)
