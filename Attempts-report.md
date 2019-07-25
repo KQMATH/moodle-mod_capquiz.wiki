@@ -12,7 +12,7 @@ The student's email address.
 ### User id (download only)
 The id of the Moodle user.
 
-### Question id (download only)
+### Moodle question id (download only)
 The id for the Moodle question.
 
 ### Answer state
