@@ -11,3 +11,4 @@ It is only users with the `viewreports` privilege that may access a report (this
 ## CAPQuiz report types
 Currently, CAPQuiz ships with the following reports:
 * [Attempts report](Attempts-report)
+* [Questions report](Questions-report)
