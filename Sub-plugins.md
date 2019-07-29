@@ -8,3 +8,4 @@ Moodle's documentation on sub-plugins is available [here](https://docs.moodle.or
 Currently, CAPQuiz supports the following sub-plugins:
 * [Reports](Reports)
   1. [Attempts report](Attempts-report)
+  2. [Questions report](Questions-report)
