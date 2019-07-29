@@ -31,14 +31,17 @@ The student's rating before the student answered the question.
 ### Previous user rating
 The student's rating after the student answered the question.
 
-### Question rating
-The question's rating before the student answered the question.
-
-### Previous question rating
+### Question's previous rating
 The question's rating after the student answered the question. If the (previous) question rating was made by the teacher, and not as a result of student attempts, a ⚠️ warning sign is displayed in front of the rating.
 
-### Rating was manually updated (download only)
+### Previous rating was manually updated (download only)
 If the question rating was made by the teacher, and not as a result of student attempts, this column will be set to true. Otherwise, false (or null if nonexistent). This is only tied to the previous question rating.
+
+### Time answered (download only)
+The date 📆 (D:M:Y) and time 🕐 (H:M:S) the question in the attempt was answered.
+
+### Time reviewed (download only)
+The date 📆 (D:M:Y) and time 🕐 (H:M:S) the question answer was reviewed in the attempt.
 
 ### Question text
 The question's text. This is what the student is suppose to "answer". This is particularly helpful when the question is randomized.
