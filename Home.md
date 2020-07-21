@@ -13,6 +13,7 @@ Welcome to the official user documentation for the [CAPQuiz activity module](htt
   2. [Publishing a quiz](Publishing-a-quiz)
   3. [Accessing reports](Accessing-reports)
   4. [Grading](Grading)
+  5. [Question Feedback](Question Feedback)
 * **Students**
 * **Administrators**
   1. [Installation instructions](Installation-instructions#installation-instructions)
