@@ -1,8 +1,8 @@
 # CAPQuiz
 Computer adaptive practice quiz module for Moodle.
 * [Project README](https://github.com/KQMATH/moodle-mod_capquiz#readme)
-* [History](https://github.com/KQMATH/moodle-mod_capquiz/wiki/History)
-* [Credits](https://github.com/KQMATH/moodle-mod_capquiz/wiki/Credits)
+* [History](History)
+* [Credits](Credits)
 
 ## Where to start ##
 
