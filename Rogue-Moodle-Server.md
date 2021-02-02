@@ -48,7 +48,8 @@ If personal accounts should have admin priviliges, this is set under Site admini
 
 ### Autonomous teachers
 
-Teachers using the moodle installation should be Course Creators, which means that they can create new courses at whim.
+Teachers using the moodle installation should be Course *Creators*,
+which means that they can create new courses at whim.
 
 An account can be assigned the course creator role from Site administration → Users → Permissions → Assign system roles
 
