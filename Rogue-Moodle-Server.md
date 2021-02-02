@@ -37,3 +37,25 @@ Enterring the course as a teacher, one can choose
 5. Enable self-enrolment (student). This is the eye icon on the appropriate line.
 
 The configuration may be tuned to select the gear icon on the self-enrolment line. As far as I can see, the defaults are fine. If one runs the same module several times, one may consider unenrolling inactive users.
+
+## Creating Teacher and Admin Users
+
+### Admin users
+
+There is always one admin user created at installation time, and this may suffice.
+
+If personal accounts should have admin priviliges, this is set under Site administration → Users → Permissions → Site administrators
+
+### Autonomous teachers
+
+Teachers using the moodle installation should be Course Creators, which means that they can create new courses at whim.
+
+An account can be assigned the course creator role from Site administration → Users → Permissions → Assign system roles
+
+If the teachers are not course creators, an administrator needs to create every course needed.
+
+### Course teachers
+
+The user creating a new course will normally be a teacher on that course.
+
+**TODO.** How to define additional teachers.
