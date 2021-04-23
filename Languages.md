@@ -1,6 +1,6 @@
 # Supported languages
 
-CAPQuiz has been translated into several languages, a full list of [translations]https://moodle.org/plugins/mod_capquiz/translations) is automatically maintained by the Moodle Plugin Directory.
+CAPQuiz has been translated into several languages, a full list of [translations](https://moodle.org/plugins/mod_capquiz/translations) is automatically maintained by the Moodle Plugin Directory.
 
 
 # How to translate CAPQuiz
