@@ -1,4 +1,12 @@
 # CAPQuiz
+
+**Note**
+This wiki is no longer maintained.
+The documentation has been moved to
+the [KQMath Wiki](https://kqmath.github.io/),
+see [https://kqmath.github.io/docs/capquiz/](https://kqmath.github.io/docs/capquiz/).
+
+
 Computer adaptive practice quiz module for Moodle.
 * [Project README](https://github.com/KQMATH/moodle-mod_capquiz#readme)
 * [History](History)
